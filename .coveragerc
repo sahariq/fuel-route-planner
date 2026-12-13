@@ -1,0 +1,3 @@
+[run]
+source = planner, config
+omit = */tests/*

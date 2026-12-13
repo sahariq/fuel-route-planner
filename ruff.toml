@@ -1,0 +1,14 @@
+line-length = 100
+
+[lint]
+# Errors, unused code, import order, modern syntax, likely bugs, type hints, commented-out code,
+# complexity.
+select = ["E", "F", "I", "UP", "B", "ANN", "ERA", "C90", "PLR09"]
+ignore = ["ANN401"] # Any is right for decoded JSON
+
+[lint.mccabe]
+max-complexity = 8
+
+[lint.per-file-ignores]
+"planner/tests/*" = ["ANN"]
+"scripts/*" = ["ANN"]
