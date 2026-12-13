@@ -8,6 +8,10 @@ The vehicle has a range of 500 miles and does 10 miles per gallon, so its tank h
 
 ![Route from New York to Los Angeles with seven fuel stops](screenshots/coast-to-coast.png)
 
+**Live:** [map](https://fuel-route-planner-us.vercel.app/?start=New%20York,NY&finish=Los%20Angeles,CA) ·
+[API](https://fuel-route-planner-us.vercel.app/api/route/?start=New%20York,NY&finish=Los%20Angeles,CA).
+The first request after a quiet period is slower, because the host has to start the app.
+
 ## Run it
 
 Needs Python 3.12 or newer. No database, no API keys, nothing to configure.
