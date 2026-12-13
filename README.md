@@ -124,8 +124,8 @@ Errors look like `{"error": {"code": "...", "message": "..."}}`:
   terminal that serves the station, and stations on one rack are near each other, so the town
   closest to the rest of its rack is chosen.
 
-I first tried the US Census Gazetteer. It gives the middle of a city's legal area, which for San
-Francisco is in the Pacific Ocean, so I used GeoNames.
+The US Census Gazetteer was not used because it gives the middle of a city's legal area, which for
+San Francisco is in the Pacific Ocean. GeoNames gives the town itself.
 
 To rebuild the files (not needed to run the project):
 
@@ -145,7 +145,7 @@ python manage.py build_data US.txt
   this rule it stops 7 times and costs $856.36 instead of $847.66, about 1% more. The $5 only steers
   the choice and is never in the total.
 - **Stations within 10 miles of the route count as on the way.** Town centres are not exits, so the
-  limit needs some room. I measured it: of 218 stations with an I-80 exit as their address, 99% are
+  limit needs some room. Measured: of 218 stations with an I-80 exit as their address, 99% are
   within 10 miles of the I-80 route and half are within 1.3. For I-10 it is 92% of 212
   (`scripts/check_positions.py`).
 - The detour from the road to the pump is not added to the distance.
