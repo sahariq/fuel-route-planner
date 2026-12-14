@@ -237,5 +237,3 @@ domain and are hard to undo, so the domain's owner should decide.
 
 Routes and map © OpenStreetMap contributors (ODbL), routing by OSRM, town positions by GeoNames
 (CC BY 4.0), map display by Leaflet.
-
-Built with help from AI coding tools.
